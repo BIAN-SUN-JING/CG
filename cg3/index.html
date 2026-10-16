@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>计算机图形学实践二 - Cube</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            margin: 0;
+            display: grid;
+            place-items: center;
+            color: #e5e7eb;
+            font-family: Arial, "Microsoft YaHei", sans-serif;
+            background: #111827;
+        }
+
+        main {
+            width: min(600px, calc(100vw - 32px));
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0 0 8px;
+            font-size: 24px;
+        }
+
+        p {
+            margin: 0 0 18px;
+            color: #9ca3af;
+        }
+
+        canvas {
+            display: block;
+            width: 100%;
+            height: auto;
+            border: 1px solid #374151;
+            border-radius: 8px;
+            background: #030712;
+            box-shadow: 0 18px 50px rgba(0, 0, 0, 0.35);
+            cursor: grab;
+            touch-action: none;
+        }
+
+        canvas.dragging {
+            cursor: grabbing;
+        }
+
+        .controls {
+            display: grid;
+            grid-template-columns: auto 1fr 52px;
+            gap: 12px;
+            align-items: center;
+            margin-top: 18px;
+            padding: 14px 16px;
+            border: 1px solid #374151;
+            border-radius: 8px;
+            background: #1f2937;
+        }
+
+        .controls label {
+            font-size: 14px;
+            white-space: nowrap;
+        }
+
+        .controls input {
+            width: 100%;
+            cursor: ew-resize;
+        }
+
+        .controls output {
+            color: #67e8f9;
+            font-variant-numeric: tabular-nums;
+            text-align: right;
+        }
+
+        .hint {
+            margin: 10px 0 0;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body onload="main()">
+    <main>
+        <h1>WebGL2 Cube</h1>
+        <p>三级 Cube 父子节点与弯曲控制</p>
+        <canvas id="webgl" width="600" height="600">
+            当前浏览器不支持 Canvas。
+        </canvas>
+        <!-- 原鞭打控制暂时隐藏
+        <div class="controls">
+            <label for="whipControl">鞭打控制</label>
+            <input id="whipControl" type="range" min="-100" max="100" value="0">
+            <output id="whipValue" for="whipControl">0</output>
+        </div>
+        -->
+        <div class="controls">
+            <label for="bendAngle">弯曲角度</label>
+            <input id="bendAngle" type="range" min="-90" max="90" value="0">
+            <output id="bendValue" for="bendAngle">0°</output>
+        </div>
+        <p class="hint">拖动滑条设置层级弯曲角度；拖动 Canvas 可改变观察角度。</p>
+    </main>
+
+    <!-- Cube 类单独存放，必须先于入口程序加载。 -->
+    <script src="Cube.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

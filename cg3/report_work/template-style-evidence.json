@@ -1,0 +1,172 @@
+{
+  "input": "D:\\CDrive-Migration\\20261015\\Users\\10296\\Downloads\\\u5b9e\u9a8c1_WebGL\u7ed8\u5236\u76f4\u7ebf_\u5b9e\u9a8c\u62a5\u544a.docx",
+  "fonts_by_char_count": {
+    "Consolas": 4810,
+    "\u5b8b\u4f53": 3434,
+    "\u9ed1\u4f53": 304
+  },
+  "direct_run_formatting_runs": 363,
+  "direct_paragraph_formatting_paragraphs": 101,
+  "heading_like_paragraphs_not_heading_style": [
+    {
+      "para_index": 1,
+      "text": "\u5b9e\u9a8c1  WebGL\u7ed8\u5236\u76f4\u7ebf",
+      "style": "Normal"
+    },
+    {
+      "para_index": 4,
+      "text": "\u4e00\u3001\u5b9e\u9a8c\u76ee\u7684",
+      "style": "Normal"
+    },
+    {
+      "para_index": 9,
+      "text": "\u4e8c\u3001\u5b9e\u9a8c\u6b65\u9aa4",
+      "style": "Normal"
+    },
+    {
+      "para_index": 10,
+      "text": "1\u3001\u5efa\u7acb HTML \u9875\u9762\u5e76\u521b\u5efa Canvas",
+      "style": "Normal"
+    },
+    {
+      "para_index": 14,
+      "text": "2\u3001\u83b7\u53d6 WebGL 1.0 \u7ed8\u56fe\u4e0a\u4e0b\u6587",
+      "style": "Normal"
+    },
+    {
+      "para_index": 18,
+      "text": "3\u3001\u7f16\u5199 GLSL ES 1.00 \u9876\u70b9\u7740\u8272\u5668\u548c\u7247\u5143\u7740\u8272\u5668",
+      "style": "Normal"
+    },
+    {
+      "para_index": 22,
+      "text": "4\u3001\u7f16\u8bd1 Shader \u5e76\u94fe\u63a5 Program",
+      "style": "Normal"
+    },
+    {
+      "para_index": 26,
+      "text": "5\u3001\u4eba\u5de5\u8bbe\u7f6e\u7ebf\u6bb5\u7aef\u70b9\u548c\u70b9\u6570",
+      "style": "Normal"
+    },
+    {
+      "para_index": 30,
+      "text": "6\u3001\u4f7f\u7528\u7ebf\u6027\u63d2\u503c\u751f\u6210\u76f4\u7ebf\u4e0a\u7684\u70b9",
+      "style": "Normal"
+    },
+    {
+      "para_index": 34,
+      "text": "7\u3001\u521b\u5efa Buffer \u5e76\u4e0a\u4f20\u9876\u70b9\u6570\u636e",
+      "style": "Normal"
+    },
+    {
+      "para_index": 38,
+      "text": "8\u3001\u628a Buffer \u6570\u636e\u7ed1\u5b9a\u5230 a_Position",
+      "style": "Normal"
+    },
+    {
+      "para_index": 42,
+      "text": "9\u3001\u6e05\u7a7a Canvas \u5e76\u7ed8\u5236\u76f4\u7ebf",
+      "style": "Normal"
+    },
+    {
+      "para_index": 46,
+      "text": "\u4e09\u3001\u5b9e\u9a8c\u6d89\u53ca API \u8c03\u7528",
+      "style": "Normal"
+    },
+    {
+      "para_index": 81,
+      "text": "\u56db\u3001\u6838\u5fc3\u7b97\u6cd5\u548c\u6280\u672f\u7ec6\u8282",
+      "style": "Normal"
+    },
+    {
+      "para_index": 82,
+      "text": "1\u3001\u76f4\u7ebf\u4e0a\u70b9\u7684\u5750\u6807\u8ba1\u7b97",
+      "style": "Normal"
+    },
+    {
+      "para_index": 86,
+      "text": "2\u3001\u9876\u70b9\u6570\u636e\u7684\u7ec4\u7ec7\u4e0e\u4f20\u8f93",
+      "style": "Normal"
+    },
+    {
+      "para_index": 90,
+      "text": "3\u3001\u4ece Buffer \u5230\u9876\u70b9\u7740\u8272\u5668\u7684\u6570\u636e\u5bf9\u5e94\u5173\u7cfb",
+      "style": "Normal"
+    },
+    {
+      "para_index": 94,
+      "text": "4\u3001\u76f4\u7ebf\u7684\u7ed8\u5236",
+      "style": "Normal"
+    },
+    {
+      "para_index": 98,
+      "text": "\u4e94\u3001\u5b9e\u9a8c\u7ed3\u679c\u622a\u56fe",
+      "style": "Normal"
+    },
+    {
+      "para_index": 100,
+      "text": "\u9644\u5f55\uff1a\u6838\u5fc3\u4ee3\u7801",
+      "style": "Normal"
+    }
+  ],
+  "examples": {
+    "direct_paragraph_formatting": [
+      {
+        "para_index": 1,
+        "text": "\u5b9e\u9a8c1  WebGL\u7ed8\u5236\u76f4\u7ebf",
+        "style": "Normal"
+      },
+      {
+        "para_index": 2,
+        "text": "\u8bfe\u7a0b\u540d\u79f0\uff1a\u8ba1\u7b97\u673a\u56fe\u5f62\u5b66    \u5b9e\u9a8c\u65e5\u671f\uff1a2026\uff0d09\uff0d22",
+        "style": "Normal"
+      },
+      {
+        "para_index": 3,
+        "text": "\u73ed\u7ea7\uff1a____________    \u59d3\u540d\uff1a____________    \u5b66\u53f7\uff1a____________",
+        "style": "Normal"
+      },
+      {
+        "para_index": 4,
+        "text": "\u4e00\u3001\u5b9e\u9a8c\u76ee\u7684",
+        "style": "Normal"
+      },
+      {
+        "para_index": 5,
+        "text": "1\u3001\u4e86\u89e3\u5728 HTML Canvas \u4e2d\u4f7f\u7528 WebGL 1.0 \u7ed8\u5236\u4e8c\u7ef4\u56fe\u5f62\u7684\u57fa\u672c\u6d41\u7a0b\u3002",
+        "style": "Normal"
+      }
+    ],
+    "direct_run_formatting": [
+      {
+        "para_index": 1,
+        "run_text": "\u5b9e\u9a8c1  WebGL\u7ed8\u5236\u76f4\u7ebf",
+        "style": "Normal"
+      },
+      {
+        "para_index": 2,
+        "run_text": "\u8bfe\u7a0b\u540d\u79f0\uff1a\u8ba1\u7b97\u673a\u56fe\u5f62\u5b66    \u5b9e\u9a8c\u65e5\u671f\uff1a2026\uff0d09\uff0d22",
+        "style": "Normal"
+      },
+      {
+        "para_index": 3,
+        "run_text": "\u73ed\u7ea7\uff1a____________    \u59d3\u540d\uff1a____________    \u5b66\u53f7\uff1a____________",
+        "style": "Normal"
+      },
+      {
+        "para_index": 4,
+        "run_text": "\u4e00\u3001\u5b9e\u9a8c\u76ee\u7684",
+        "style": "Normal"
+      },
+      {
+        "para_index": 5,
+        "run_text": "1\u3001\u4e86\u89e3\u5728 HTML Canvas \u4e2d\u4f7f\u7528 WebGL 1.0 \u7ed8\u5236\u4e8c\u7ef4\u56fe\u5f62\u7684\u57fa\u672c\u6d41\u7a0b\u3002",
+        "style": "Normal"
+      }
+    ]
+  },
+  "notes": [
+    "Direct formatting is not always wrong, but it often causes inconsistent output when templates change.",
+    "Heading-like paragraphs not using Heading styles can break TOC and accessibility."
+  ]
+}
