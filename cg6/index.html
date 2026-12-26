@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>日地月系统 · 实验 5</title>
+  <style>
+    :root { color-scheme: dark; font-family: system-ui, "Microsoft YaHei", sans-serif; }
+    body { margin: 0; overflow: hidden; background: #020511; color: #f0f3fa; }
+    canvas { display: block; width: 100vw; height: 100dvh; touch-action: none; cursor: grab; }
+    canvas:active { cursor: grabbing; }
+    .clock { position: fixed; left: 50%; bottom: max(22px, env(safe-area-inset-bottom));
+      transform: translateX(-50%); display: grid; grid-template-columns: auto minmax(58px, 136px) 7ch;
+      align-items: center; gap: 15px; padding: 12px 18px; background: #101727df;
+      border: 1px solid #ffffff24; border-radius: 24px; font-size: 13px; white-space: nowrap; }
+    input { width: 100%; margin: 0; accent-color: #b8cde3; }
+    output { color: #b8cde3; font-variant-numeric: tabular-nums; text-align: right; }
+    #error { position: fixed; inset: 35% 12% auto; text-align: center; }
+    @media (max-width: 360px) { .clock { gap: 8px; } }
+  </style>
+  <script defer src="sky.js"></script>
+  <script defer src="system.js"></script>
+  <script defer src="shaders.js"></script>
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <canvas id="scene" tabindex="0" aria-label="日地月系统。V 切换视角，拖动旋转，滚轮缩放或前进。自由视角使用 WASD 移动，Q 和 E 升降，F 返回地球附近。"></canvas>
+  <div class="clock">
+    <label for="rate">时间流速</label>
+    <input id="rate" type="range" min="0" max="11" step="1" value="6">
+    <output for="rate" id="speed"></output>
+  </div>
+  <p role="alert" id="error" hidden></p>
+</body>
+</html>

@@ -1,0 +1,45 @@
+:root { color-scheme:light; font-family:Arial,"Microsoft YaHei",sans-serif; color:#111; background:#fff }
+* { box-sizing:border-box }
+[hidden] { display:none !important }
+body { margin:12px }
+h1,h2,p { margin:0 }
+h1 { font-size:21px }
+h2 { font-size:16px }
+.toolbar { display:flex; align-items:center; gap:8px; flex-wrap:wrap }
+header { margin-bottom:10px }
+button { padding:3px 9px; color:#111; font:inherit; font-size:14px; cursor:pointer; touch-action:manipulation }
+button:disabled { cursor:default }
+:focus-visible { outline:2px solid #111; outline-offset:2px }
+.layout { display:grid; grid-template-columns:minmax(0,1fr) 245px; gap:16px; align-items:start }
+#sceneCard { display:flex; flex-direction:column; min-width:0 }
+#viewport { position:relative; height:calc(100vh - 110px); height:calc(100dvh - 110px); min-height:310px; overflow:hidden; border:1px solid #777; background:#eee }
+#scene,#map { display:block; width:100%; height:100%; touch-action:none; outline-offset:-3px }
+#scene { position:absolute; inset:0 }
+.toolbar { margin-top:7px }
+.coords { font-size:14px; line-height:1.6 }
+.coords { margin:8px 0; font-variant-numeric:tabular-nums }
+.mapbox { margin-top:6px; width:100%; aspect-ratio:1.45; position:relative; border:1px solid #888 }
+#map { position:absolute; inset:0 }
+.object-tag { position:absolute; pointer-events:none; color:#000; background:#fff; border:1px solid #555; padding:1px 5px; font-size:13px; white-space:nowrap }
+.object-tag { transform:translate(-50%,calc(-100% - 10px)) }
+.object-tag::after { position:absolute; content:""; left:50%; top:100%; height:10px; border-left:1px solid #333 }
+#reticle { position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); pointer-events:none; width:15px; height:15px }
+#reticle::before,#reticle::after { content:""; position:absolute; top:6px; width:15px; height:3px; border:1px solid #222; background:#fff }
+#reticle::after { transform:rotate(90deg) }
+#touchNav { position:absolute; left:6px; bottom:7px; display:grid; grid-template-columns:repeat(3,32px); gap:3px }
+#touchNav button { padding:4px; touch-action:none }
+#errorPane { position:absolute; inset:0; display:grid; align-content:center; text-align:center; padding:16px; background:white }
+#sceneCard:fullscreen,#sceneCard.full-view { width:100%; height:100%; padding:6px; background:#fff }
+#sceneCard.full-view { position:fixed; inset:0; z-index:2 }
+#sceneCard:fullscreen #viewport,#sceneCard.full-view #viewport { height:auto; flex:1; min-height:0 }
+body:has(#sceneCard.full-view) { overflow:hidden }
+#sceneCard.observing { padding:0 }
+#sceneCard.observing #viewport { border:0 }
+#sceneCard.observing .toolbar { position:absolute; top:8px; right:8px; margin:0 }
+#sceneCard.observing.pointer-locked .toolbar,#sceneCard.observing #fullscreen { display:none }
+@media(max-width:720px) {
+  body { margin:8px }
+  .layout { grid-template-columns:1fr; gap:12px }
+  #viewport { height:58vh; height:58dvh; min-height:250px }
+  aside { max-width:320px }
+}

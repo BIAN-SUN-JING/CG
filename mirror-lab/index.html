@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>平面镜成像实验</title>
+  <link rel="license" href="assets/SOURCES.md">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header><h1>平面镜成像实验</h1></header>
+    <div class="layout">
+      <section id="sceneCard" aria-label="三维场景">
+        <div id="viewport">
+          <canvas id="scene" tabindex="0" aria-label="三维场景"></canvas>
+          <span id="tagMirror" class="object-tag" hidden>镜子</span>
+          <span id="tagCube" class="object-tag" hidden>魔方</span>
+          <div id="reticle" hidden aria-hidden="true"></div>
+
+          <div id="touchNav" hidden aria-label="移动视角">
+            <button data-motion="KeyW" aria-label="向前">↑</button><button data-motion="KeyA" aria-label="向左">←</button>
+            <button data-motion="KeyS" aria-label="向后">↓</button><button data-motion="KeyD" aria-label="向右">→</button>
+            <button data-motion="KeyE" aria-label="上升">升</button><button data-motion="KeyQ" aria-label="下降">降</button>
+          </div>
+          <div id="errorPane" hidden role="alert"><strong>三维场景暂不可用</strong><p id="errorText"></p></div>
+        </div>
+        <div class="toolbar">
+          <button id="mainAction">开始自由观察</button><button id="fullscreen">全屏</button>
+
+        </div>
+      </section>
+      <aside aria-label="布置图">
+        <h2>俯视图</h2>
+
+        <div class="mapbox"><canvas id="map" tabindex="0" aria-label="魔方位置"></canvas></div>
+        <p class="coords">魔方中心（米）<br>
+          X = <output id="coordX"></output>　Y = <output id="coordY"></output>　Z = <output id="coordZ"></output>
+        </p>
+        <button id="resetPosition">重置魔方</button>
+      </aside>
+    </div>
+  </main>
+  <script src="assets/textures.js"></script>
+  <script src="config.js"></script>
+  <script src="math3d.js"></script>
+  <script src="gl.js"></script>
+  <script src="picking.js"></script>
+  <script src="sky.js"></script>
+  <script src="ground.js"></script>
+  <script src="cube.js"></script>
+  <script src="shadows.js"></script>
+  <script src="mirror.js"></script>
+  <script src="scene.js"></script>
+  <script src="renderer.js"></script>
+  <script src="controls.js"></script>
+  <script src="placement.js"></script>
+  <script src="fullscreen.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
